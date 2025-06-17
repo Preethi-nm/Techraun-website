@@ -1,0 +1,58 @@
+[
+    {
+        "main":[
+            {
+                "heading":"Product Strategy and Consulting",
+                "imageUrl":"services/background.jpg",
+                "content":"Collaborate with our experts to define a clear product strategy aligned with your business goals and market needs."
+            },
+              {
+                "heading":"Product Design and Prototyping",
+                "imageUrl":"services/background.jpg",
+                "content":"Design intuitive user interfaces and experiences (UI/UX) and create prototypes to validate concepts and gather feedback early in the development process."
+            },
+              {
+                "heading":"Agile Development",
+                "imageUrl":"services/background.jpg",
+                "content":" Adopt Agile methodologies to rapidly iterate and deliver features, ensuring flexibility and responsiveness to changing requirements and market dynamics."
+            },
+              {
+                "heading":"Full-stack Development",
+                "imageUrl":"services/background.jpg",
+                "content":"Leverage our expertise in front-end, back-end, and database development to build scalable and performant software solutions."
+            },
+              {
+                "heading":"Quality Assurance and Testing",
+                "imageUrl":"services/background.jpg",
+                "content":"Conduct rigorous testing and quality assurance to ensure reliability, security, and performance of your software product."
+            },
+              {
+                "heading":"Deployment and Support",
+                "imageUrl":"services/background.jpg",
+                "content":"Deploy your software product to production environments and provide ongoing support, maintenance, and updates to ensure smooth operation and user satisfaction."
+            }
+        ],
+        "footer":[
+              {
+                "heading":"Expertise",
+                "imageUrl":"services/client (1).png",
+                "content":" Our team of software engineers, architects, and designers bring deep expertise in developing innovative software products across various industries and technologies."
+            },
+              {
+                "heading":"Innovation",
+                "imageUrl":"services/innovation1.png",
+                "content":"Stay ahead of the competition with access to cutting-edge technologies and industry best practices that drive product innovation and differentiation"
+            },
+              {
+                "heading":"Customer-Centric Approach",
+                "imageUrl":"services/review (1).png",
+                "content":"We prioritize understanding your users' needs and behaviors to deliver products that exceed expectations and drive user engagement."
+            },
+              {
+                "heading":"Scalability",
+                "imageUrl":"services/growth-report.png",
+                "content":"Build scalable and flexible software architectures that can grow with your business and adapt to future needs and demands."
+            }
+        ]
+    }
+]

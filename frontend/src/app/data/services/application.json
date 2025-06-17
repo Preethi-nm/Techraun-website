@@ -1,0 +1,37 @@
+[
+    {
+       "main": [
+        {"heading":"Custom Application Development",
+        "imageUrl":"services/background.jpg",
+        "content":" We design and develop bespoke software solutions that align perfectly with your business goals and operational requirements."},
+    {"heading":"Application Maintenance & Support",
+        "imageUrl":"services/background.jpg",
+        "content":" We design and develop bespoke software solutions that align perfectly with your business goals and operational requirements."},
+    {"heading":"Legacy Application Modernization",
+        "imageUrl":"services/background.jpg",
+        "content":"Transform outdated applications into modern, efficient systems that leverage the latest technologies and improve performance."},
+    {"heading":"Mobile App Development",
+        "imageUrl":"services/background.jpg",
+        "content":" Create intuitive and feature-rich mobile applications that engage users and enhance your mobile presence."}
+    ],
+    "footer":[
+        {
+         "ImageUrl":"services/expertise1.png",
+        "Heading":"Expertise",
+        "Content":" Our team brings extensive expertise in diverse technologies and industries, ensuring we deliver solutions that drive business success." },
+        {
+         "ImageUrl":"services/collaborate.png",
+        "Heading":"Collaborative Approach",
+        "Content":" We work closely with clients throughout the development and maintenance process, prioritizing transparent communication and feedback." },
+         {
+         "ImageUrl":"services/quality-assuarance.png",
+        "Heading":"Quality Assurance",
+        "Content":" Rigorous testing and quality assurance processes guarantee high-performance, reliable applications that exceed expectations." },
+       {
+         "ImageUrl":"services/satisfaction.png",
+        "Heading":"Customer Satisfaction",
+        "Content":"We are committed to achieving customer satisfaction by delivering on-time, within budget, and with superior quality." }
+]
+       
+    }
+]

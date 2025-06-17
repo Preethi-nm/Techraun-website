@@ -1,0 +1,52 @@
+[
+    {
+        "main":[
+            {
+                "heading":"Data Analytics",
+                "imageUrl":"services/background.jpg",
+                "content":"Transform raw data into actionable insights with our advanced data analytics services. From data visualization to predictive analytics, we help you make informed decisions that drive business growth."
+            },
+             {
+                "heading":"Machine Learning",
+                "imageUrl":"services/background.jpg",
+                "content":"Harness the potential of machine learning algorithms to automate processes, uncover patterns in data, and enhance decision-making capabilities."
+            },
+             {
+                "heading":"Natural Language Processing (NLP)",
+                "imageUrl":"services/background.jpg",
+                "content":"Utilize NLP techniques to analyze and interpret human language data, enabling applications such as chatbots, sentiment analysis, and content categorization."
+            },
+             {
+                "heading":"Computer Vision",
+                "imageUrl":"services/background.jpg",
+                "content":"Develop computer vision solutions to extract meaningful information from visual data, enabling applications in image recognition, object detection, and video analysis."
+            },
+             {
+                "heading":"Big Data Solutions",
+                "imageUrl":"services/background.jpg",
+                "content":"Design and implement scalable big data solutions that enable storage, processing, and analysis of large volumes of data to extract valuable insights and drive innovation."
+            }
+        ],
+        "footer":[
+            {
+                "heading":"Expertise",
+                "imageUrl":"services/expertise.png",
+                "content":"Our team comprises data scientists, AI engineers, and domain experts with deep knowledge and experience in implementing complex data and AI solutions."
+            },
+             {
+                "heading":"Customization",
+                "imageUrl":"services/design.png",
+                "content":"We tailor our services to meet your specific business needs, ensuring our solutions are aligned with your objectives and deliver measurable results."
+            },
+             {
+                "heading":"Innovation",
+                "imageUrl":"services/innovation.png",
+                "content":" We stay at the forefront of technological advancements in data science and AI to offer innovative solutions that give your business a competitive edge."
+            }, {
+                "heading":"Client Success",
+                "imageUrl":"services/trophy.png",
+                "content":"We are committed to your success and strive to build long-term partnerships by delivering high-quality, scalable solutions that exceed your expectations."
+            }
+        ]
+    }
+]

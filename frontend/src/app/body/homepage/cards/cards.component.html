@@ -1,0 +1,17 @@
+<main>
+<div class="container">
+    <div class="h1">OUR SERVICES</div>
+    <div class="row">
+        <div class="col-12 col-sm-12 col-md-4" *ngFor="let item of footerServices">
+            <div class="card mx-auto">
+                <div class="design"> </div>
+                <div class="card-heading"><h5>{{item.heading}}</h5> </div>
+                <!-- <img [src]="item.imageUrl" alt="images"> -->
+                <div class="overlay">  
+                    <div class="text">{{item.content}}</div>
+                </div>
+        </div>
+        </div>
+</div>
+</div>
+</main>

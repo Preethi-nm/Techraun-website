@@ -1,0 +1,15 @@
+# Node modules (both frontend and backend)
+frontend/node_modules/
+server/node_modules/
+
+# Environment files
+frontend/.env
+server/.env
+
+# Log files
+*.log
+
+# OS/IDE specific files
+.DS_Store
+.vscode/
+``

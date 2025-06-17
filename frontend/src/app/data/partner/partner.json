@@ -1,0 +1,41 @@
+[
+    {
+       "main":[
+        {
+            "heading":"Audit Services",
+            "imageUrl":"services/background.jpg",
+            "content":"Ensure compliance and transparency with our thorough audit services tailored to meet regulatory requirements and industry standards."
+        },
+         {
+            "heading":"Tax Advisory",
+            "imageUrl":"services/background.jpg",
+            "content":"Minimize tax liabilities and maximize savings with our strategic tax planning and advisory services, designed to optimize financial outcomes."
+        },
+         {
+            "heading":"Financial Reporting",
+            "imageUrl":"services/background.jpg",
+            "content":"Prepare accurate and timely financial reports that provide insights into your business performance and support informed decision-making."
+        }, {
+            "heading":"Compliance and Risk Management",
+            "imageUrl":"services/background.jpg",
+            "content":"Navigate regulatory challenges and mitigate financial risks with our expert guidance and compliance solutions."
+        }
+       ] ,
+       "footer":[
+         {
+            "heading":"Expertise",
+            "imageUrl":"services/best-customer-experience (1).png",
+            "content":"  Our team of audit and tax professionals brings extensive industry knowledge and experience to deliver reliable and effective solutions."
+        },
+         {
+            "heading":"Client-Centric Approach",
+            "imageUrl":"services/customer-centricity.png",
+            "content":" We prioritize understanding your unique business needs to provide personalized solutions that drive business growth and success."
+        }, {
+            "heading":"Ethical Standards",
+            "imageUrl":"services/compliance.png",
+            "content":"Upholding the highest ethical standards, we ensure integrity and transparency in every aspect of our services."
+        }
+       ]
+    }
+]

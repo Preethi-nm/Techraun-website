@@ -1,0 +1,57 @@
+[
+    {
+        "main":[
+            {
+                "heading":"Custom Enterprise Application Development",
+                "imageUrl":"services/background.jpg",
+                "content":" Design and develop bespoke enterprise applications tailored to your specific business processes and requirements."
+            },
+            {
+                "heading":"Enterprise Resource Planning (ERP) Solutions",
+                "imageUrl":"services/background.jpg",
+                "content":" Implement and integrate ERP systems to centralize and automate core business functions such as finance, HR, supply chain management, and more."
+            },
+            {
+                "heading":"Customer Relationship Management (CRM) Systems",
+                "imageUrl":"services/background.jpg",
+                "content":"Deploy CRM solutions to manage customer interactions, streamline sales processes, and enhance customer satisfaction."
+            },
+            {
+                "heading":"Integration Services",
+                "imageUrl":"services/background.jpg",
+                "content":"Integrate disparate systems, applications, and data sources to ensure seamless data flow and real-time connectivity across your organization."
+            },
+            {
+                "heading":"Legacy System Modernization",
+                "imageUrl":"services/background.jpg",
+                "content":"Upgrade and modernize legacy applications and systems to enhance performance, scalability, and compatibility with modern technologies."
+            },
+              {
+                "heading":"API Development and Management",
+                "imageUrl":"services/background.jpg",
+                "content":"Develop APIs (Application Programming Interfaces) and manage API lifecycle to facilitate data exchange and interoperability between systems."
+            }
+        ],
+        "footer":[
+            {
+                "heading":"Expertise",
+                "imageUrl":"services/client (1).png",
+                "content":" Our team of developers and integration specialists possess extensive experience in designing and implementing enterprise applications and integrations across various industries."
+            },
+            {
+                "heading":"Scalability",
+                "imageUrl":"services/growth-report.png",
+                "content":"Scale your applications and integrations to accommodate business growth and evolving requirements without disruption to operations."
+            },
+            {
+                "heading":"Integration Expertise",
+                "imageUrl":"services/self-management.png",
+                "content":"We excel in complex integrations, ensuring seamless connectivity between applications, systems, and data sources to optimize business processes."
+            },{
+                "heading":"Collaborative Approach",
+                "imageUrl":"services/collab.png",
+                "content":"We work closely with your team to understand your unique business challenges and requirements, delivering solutions that align with your strategic objectives."
+            }
+        ]
+    }
+]

@@ -1,0 +1,62 @@
+main{
+    margin-top: 40px;
+}
+
+.card{
+    height: 22rem;
+    width: 18rem;
+    border:none;
+  margin-bottom: 30px;
+    box-shadow: 3px 3px  6px lightblue;
+    transition: transform 0.3s ease;
+    .card-head{
+        
+                  .color{
+            position:absolute;
+            height: 5rem;
+            width: 5rem;
+            background-color: rgb(4, 4, 110);
+            box-shadow: 4px 4px 3px rgb(166, 163, 163);
+            border-radius: 50%;
+            left: 35%;
+            top:10px;
+         }
+
+         img{
+             position: relative;
+            height: 3rem;
+            width:3rem;
+            left: 41%;
+            top:25px;
+            
+             }
+           
+    }
+
+
+      h5{
+                position: relative;
+                text-align: center;
+                font-family: sans-serif;
+               margin: 10px;
+             color:rgb(4, 4, 110) ;
+             top:55px;
+             font-weight: bold;
+             }
+             p{
+            position: relative;
+                margin: 20px;
+                 top:40px;
+                 font-family: sans-serif;
+                 color:black ;
+             }
+}
+h1{
+        text-align: center;
+        font-family: sans-serif;
+        margin-bottom: 60px;
+        font-weight: bold;
+    }
+    .card:hover{
+        transform: scale(1.10);
+    }

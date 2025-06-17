@@ -1,0 +1,79 @@
+[
+    {
+        "main":[
+            {
+                "heading":"Proven Track Record",
+                 "imageUrl":"home/video-record (1).png",
+                "content":"With over a quarter-century of experience, Techraun specializes in building custom software products across diverse industries, ensuring rapid deployment and impactful results from the outset."
+            },
+              {
+                "heading":"Efficient Solution Delivery",
+               
+                "imageUrl":"home/global (2).png",
+                "content":"Utilizing our unique teams and engagement models, we deliver software solutions faster and more efficiently, minimizing code and maximizing iterative progress to achieve swift project milestones."
+            },
+              {
+                "heading":"Seamless Integration Assurance",
+               
+                "imageUrl":"home/integrity (1).png",
+                "content":"We prioritize a thorough understanding of your technical landscape to seamlessly integrate solutions without disrupting your ongoing operations, ensuring innovative outcomes without unnecessary risks."
+            },
+              {
+                "heading":"Comprehensive Analytics",
+               
+                "imageUrl":"home/monitor (1).png",
+                "content":"Embedded with robust data management and analytics capabilities, our solutions provide comprehensive insights from day one, empowering informed decision-making and strategic planning."
+            },
+              {
+                "heading":"Agile Organizational Structure",
+        
+                "imageUrl":"home/framework (1).png",
+                "content":"Techraun's optimal size enables agile and efficient operations, ensuring unparalleled accessibility and responsiveness, including direct engagement at the C-level."
+            },
+              {
+                "heading":"On-demand Skilled Professionals",
+                
+                "imageUrl":"home/on-demand-service (1).png",
+                "content":"We assemble dedicated teams of expert engineers tailored to each client's needs, offering immediate access to seasoned professionals without delays, complexities, or risks."
+            }
+        ],
+        "footer":[
+             {
+                "heading":"Application Development and Maintenance",
+                "content":"Transform your ideas into robust applications that drive business growth and efficiency."
+            },
+              {
+              "heading":"Artificial Intelligence",
+                "content":"Harness the power of AI to automate processes, gain insights, and enhance decision-making capabilities."
+            },
+              {
+                "heading":"Cloud Solutions",
+                "content":" Leverage scalable and secure cloud services to optimize operations and flexibility."
+            },
+              {
+                "heading":"Cybersecurity ",
+                "content":" Protect your data and infrastructure with our innovative cybersecurity solutions and strategies."
+            },
+              {
+                "heading":"Data Engineering",
+                "content":"Unlock the potential of your data with advanced engineering and analytics solutions."
+            },
+              {
+                "heading":"Enterprise Applications and Integrations",
+                "content":" Integrate and streamline your business processes with innovative enterprise applications."
+            } ,
+            {
+                "heading":"Quality Assurance and Engineering", 
+                "content":"Ensure superior quality and performance with our innovative testing and engineering services."
+            } ,
+            {
+                "heading":"Software Product Engineering",
+                "content":"From concept to deployment, we engineer innovative software products that meet market demands."
+            } ,
+            {
+                "heading":"Enterprise turnkey Solutions",
+                "content":"Simplify complex operations with our innovative end-to-end solutions tailored to your enterprise."
+            } 
+        ]
+    }
+]

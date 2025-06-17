@@ -1,0 +1,42 @@
+<app-navigationbar></app-navigationbar>
+<main>
+    <div class="content">
+      <img src="services\luca-bravo-9l_326FISzk-unsplash.jpg" alt="images">
+    <div class="item">
+        <h1>Application Development</h1>
+        <h1 id="head"> and Maintenance</h1>
+    </div>
+  </div>
+  <div class="container">
+  <div class="content2">
+  <p>At Techraun Consulting Solutions Private Limited, we specialize in comprehensive application development and maintenance services tailored to meet the dynamic needs of modern businesses. Whether you're looking to build a new application from scratch or enhance an existing one, our team of experts is here to support you every step of the way.</p>
+  </div>
+  <!-- card -->
+  <div class="card-content">
+    <h1>OUR SERVICES</h1>
+   <div class="row">
+    <div class="col-12 col-sm-6 col-md-6 col-lg-4 col-xl-3 mb-4 " *ngFor="let item of mainServices">
+      <div class="cards" >
+        <div class="color">
+          <h5>{{item.heading}}</h5>
+        </div>
+        <img [src]="item.imageUrl" alt="images">
+        <p>{{item.content}}</p>
+     </div>
+    </div>
+   </div>
+   
+  </div>
+   <!-- card -->
+   <div class="foot">
+    <h1>Why Choose Us?</h1>
+    <div class="card1-content">
+    <div class="card1" *ngFor="let item of footerServices">
+      <img [src]="item.ImageUrl" alt="images">
+      <h1>{{item.Heading}}</h1>
+      <p> {{item.Content}}</p>
+    </div>
+    </div>
+   </div>
+  </div>
+</main>

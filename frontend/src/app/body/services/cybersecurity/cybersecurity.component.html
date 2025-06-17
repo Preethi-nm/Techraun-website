@@ -1,0 +1,41 @@
+<app-navigationbar></app-navigationbar>
+<main>
+    <div class="content">
+      <img src="images\cybersecurity.jpg" alt="images">
+    <div class="item">
+        <h1>Cybersecurity</h1>
+    </div>
+  </div>
+  <div class="container">
+  <div class="content2">
+  <p>Your trusted partner in safeguarding your digital assets and protecting your business from evolving cyber threats. Our cybersecurity services are designed to provide comprehensive protection, proactive threat detection, and rapid incident response to ensure your organization remains secure and resilient.</p>
+  </div>
+  <!-- card -->
+  <div class="card-content">
+    <h1>OUR SERVICES</h1>
+   <div class="row">
+    <div class="col-12 col-sm-12 col-md-6 col-lg-4 col-xl-3 mb-4" *ngFor="let item of mainServices">
+      <div class="cards" >
+        <div class="color">
+          <h5>{{item.heading}}</h5>
+        </div>
+        <img [src]="item.imageUrl" alt="images">
+        <p>{{item.content}}</p>
+     </div>
+    </div>
+   </div>
+   
+  </div>
+   <!-- card -->
+   <div class="foot">
+    <h1>Why Choose Us?</h1>
+    <div class="card1-content">
+    <div class="card1" *ngFor="let item of footerServices">
+      <img [src]="item.imageUrl" alt="images">
+      <h1>{{item.heading}}</h1>
+      <p> {{item.content}}</p>
+    </div>
+    </div>
+   </div>
+   </div>
+</main>

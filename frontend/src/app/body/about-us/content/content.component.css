@@ -1,0 +1,538 @@
+main{
+position: relative;
+top: 3rem;
+}
+h1{
+  text-align: center;
+  font-weight: bold;
+}
+.content1{
+  position:relative;
+  h1{
+font-family:sans-serif;
+text-align: center;
+font-weight: bolder; 
+  }
+  .item1{
+    position: relative;
+    h1{
+      font-size: 29px;
+      font-family:sans-serif;
+    }
+    p{
+      font-family:sans-serif;
+      font-size: 20px;
+    }
+  }
+}
+    .card-content{
+   
+      h1{
+          font-family:sans-serif;
+          font-weight: bold;
+          text-align:center;
+          margin-bottom: 30px;
+      }
+      .row{
+        position: relative;
+        margin: auto;
+      }
+  }
+.card{
+    height: 10rem;
+    width: 63rem;
+ border:none;
+ margin: auto;
+
+
+    box-shadow: 3px 3px  6px grey;
+    .card-head{
+        
+             .color{
+            position:absolute;
+            height: 5rem;
+            width: 5rem;
+            background-color: black;
+            box-shadow: 4px 4px 3px rgb(166, 163, 163);
+            border-radius: 50%;
+            left: 5%;
+            top:35px;
+         }
+
+         img{
+             position: relative;
+            height: 3rem;
+            width:3rem;
+            left: 6.5%;
+            top:48px;
+            
+             }
+           
+    }
+
+
+      h5{
+                position: relative;
+                text-align: center;
+                font-family: sans-serif;
+             color:black;
+             font-weight: bold;
+             top:-27px;
+             }
+             p{
+            position: relative;
+            width:53rem;
+                margin: 0px;
+                 top:-28px;
+                 left:10rem;
+                 font-family: sans-serif;
+                 color:black ;
+             }
+}
+h1{
+        text-align: center;
+        font-family: sans-serif;
+        margin-bottom: 60px;
+        font-weight: bold;
+    }
+    /* #card{
+    width: 33rem;
+    .card-head{
+      .color{
+         left: 43%;
+            top:10px;
+      }
+      img{
+         left: 46%;
+            top:25px;
+      }
+    }
+    } */
+
+ @media(0px <= width <= 380px){
+  main{
+    top: 2rem;
+}
+  
+.content1{
+  h1{
+font-size: 20px;
+  }
+  .item1{
+    margin: 5px;
+    h1{
+      font-size:15px;
+    }
+    p{
+      font-size: 12px;
+    }
+  }
+}
+   .card-content{
+         h1{
+              font-size: 20px;
+            }
+            .row{
+              margin-left: 10px;
+            }
+        }
+  .card{
+    height: 22rem;
+    width:15rem;
+
+    .card-head{
+        
+             .color{
+            position:absolute;
+            height: 5rem;
+            width: 5rem;
+            background-color: black;
+            box-shadow: 4px 4px 3px rgb(166, 163, 163);
+            border-radius: 50%;
+            left: 30%;
+            top:50px;
+         }
+
+         img{
+             position: relative;
+            height: 3rem;
+            width:3rem;
+            left:36%;
+            top:64px;
+            
+             }
+           
+    }
+
+
+      h5{
+                position: relative;
+                text-align: center;
+                font-family: sans-serif;
+             color:black;
+             font-weight: bold;
+                          }
+             p{
+            width:13rem;
+                margin: 10px;
+                 top:45px;
+                 left:10px;
+               font-size: 13px;
+             }
+}
+h1{
+        text-align: center;
+        font-family: sans-serif;
+        margin-bottom: 60px;
+        font-weight: bold;
+    }
+#card{
+  height: 26rem;
+  h5{
+    font-size: 14px;
+  }
+     
+             .color{
+         
+            height: 5rem;
+            width: 5rem;
+            left: 30%;
+            top:60px;
+         }
+
+         img{
+            
+            height: 3rem;
+            width:3rem;
+            left:36%;
+            top:70px;
+            
+             }
+}
+}
+@media(381px<= width <= 576px){
+   main{
+    top: 2rem;
+}
+  
+.content1{
+  h1{
+font-size: 20px;
+  }
+  .item1{
+    margin: 5px;
+    h1{
+      font-size:15px;
+    }
+    p{
+      font-size: 12px;
+    }
+  }
+}
+   .card-content{
+         h1{
+              font-size: 20px;
+            }
+            .row{
+              margin-left: 10px;
+            }
+        }
+  .card{
+    height: 22rem;
+    width:15rem;
+
+    .card-head{
+        
+             .color{
+            position:absolute;
+            height: 5rem;
+            width: 5rem;
+            background-color: black;
+            box-shadow: 4px 4px 3px rgb(166, 163, 163);
+            border-radius: 50%;
+            left: 30%;
+            top:50px;
+         }
+
+         img{
+             position: relative;
+            height: 3rem;
+            width:3rem;
+            left:36%;
+            top:64px;
+            
+             }
+           
+    }
+
+
+      h5{
+                position: relative;
+                text-align: center;
+                font-family: sans-serif;
+             color:black;
+             font-weight: bold;
+                          }
+             p{
+            width:13rem;
+                margin: 10px;
+                 top:45px;
+                 left:10px;
+               font-size: 13px;
+             }
+}
+h1{
+        text-align: center;
+        font-family: sans-serif;
+        margin-bottom: 60px;
+        font-weight: bold;
+    }
+#card{
+  height: 26rem;
+  h5{
+    font-size: 14px;
+  }
+     
+             .color{
+         
+            height: 5rem;
+            width: 5rem;
+            left: 30%;
+            top:60px;
+         }
+
+         img{
+            
+            height: 3rem;
+            width:3rem;
+            left:36%;
+            top:70px;
+            
+             }
+}
+}
+@media(577px<= width <= 768px){
+  
+  main{
+    top: 2rem;
+}
+  
+.content1{
+  
+  h1{
+font-size: 30px;
+  }
+  .item1{
+    margin: 5px;
+    h1{
+      font-size:25px;
+    }
+    p{
+      font-size: 17px;
+    }
+  }
+}
+   .card-content{
+  
+         h1{
+              font-size: 25px;
+            }
+        }
+     .card{
+      width: 32rem;
+      height: 15rem;
+          .card-head{
+        
+             .color{
+        
+            height: 5rem;
+            width: 5rem;
+            top:50px;
+         }
+
+         img{
+             position: relative;
+            height: 3rem;
+            width:3rem;
+            left:8%;
+            top:64px;
+            
+             }
+           
+    }
+        p{
+          width: 22rem;
+          left:8rem;
+        }
+
+     } 
+     #card{
+      height: 20rem;
+    .card-head{
+        
+             .color{
+        
+            height: 5rem;
+            width: 5rem;
+            top:70px;
+         }
+
+         img{
+             position: relative;
+            height: 3rem;
+            width:3rem;
+            left:8%;
+            top:83px;
+            
+             }
+           
+    }
+     }
+  }
+  @media(769px<= width <= 992px){
+  main{
+    top: 2rem;
+}
+  
+.content1{
+  
+  h1{
+font-size: 30px;
+  }
+  .item1{
+    margin: 5px;
+    h1{
+      font-size:25px;
+    }
+    p{
+      font-size: 17px;
+    }
+  }
+}
+   .card-content{
+  
+         h1{
+              font-size: 25px;
+            }
+        }
+     .card{
+      width: 32rem;
+      height: 15rem;
+
+          .card-head{
+        
+             .color{
+        
+            height: 5rem;
+            width: 5rem;
+            top:50px;
+         }
+
+         img{
+             position: relative;
+            height: 3rem;
+            width:3rem;
+            left:8%;
+            top:64px;
+            
+             }
+           
+    }
+        p{
+          width: 22rem;
+          left:8rem;
+        }
+
+     } 
+     #card{
+      height: 20rem;
+    .card-head{
+        
+             .color{
+        
+            height: 5rem;
+            width: 5rem;
+            top:70px;
+         }
+
+         img{
+             position: relative;
+            height: 3rem;
+            width:3rem;
+            left:8%;
+            top:83px;
+            
+             }
+           
+    }
+     }
+  }
+@media(993px <= width <=1030px){
+main{
+    top: 2rem;
+}
+  
+.content1{
+  
+  h1{
+font-size: 30px;
+  }
+  .item1{
+    margin: 5px;
+    h1{
+      font-size:25px;
+    }
+    p{
+      font-size: 17px;
+    }
+  }
+}
+   .card-content{
+  
+         h1{
+              font-size: 25px;
+            }
+        }
+     .card{
+       
+        width: 54rem;
+        height: 12rem;
+        p{
+          width: 40rem;
+        }
+     } 
+  
+}
+/* @media(1031px <= width <=2000px){
+main{
+    top: 2rem;
+}
+  
+.content1{
+  
+  h1{
+font-size: 30px;
+  }
+  .item1{
+    margin: 5px;
+    h1{
+      font-size:25px;
+    }
+    p{
+      font-size: 17px;
+    }
+  }
+}
+   .card-content{
+  
+         h1{
+              font-size: 25px;
+            }
+        }
+     .card{
+        width: 54rem;
+        height: 12rem;
+        p{
+          width: 40rem;
+        }
+     }  */

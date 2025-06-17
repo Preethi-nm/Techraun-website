@@ -1,0 +1,59 @@
+[
+    {
+        "main":[
+            {
+                "heading":"Cyber Threat Detection and Prevention",
+                "imageUrl":"services/background.jpg",
+                "content":" Implement advanced security measures to detect, prevent, and mitigate cyber threats such as malware, ransomware, phishing attacks, and insider threats."
+            },
+              {
+                "heading":"Network Security",
+                "imageUrl":"services/background.jpg",
+                "content":"Secure your network infrastructure against unauthorized access, data breaches, and other network-based vulnerabilities with robust firewall, VPN, and intrusion detection systems."
+            },
+              {
+                "heading":"Endpoint Security",
+                "imageUrl":"services/background.jpg",
+                "content":" Protect endpoint devices including desktops, laptops, mobile devices, and servers from security breaches and malware attacks with endpoint protection platforms and security solutions."
+            },
+              {
+                "heading":"Cloud Security",
+                "imageUrl":"services/background.jpg",
+                "content":" Ensure the security of your cloud environments, applications, and data with cloud-specific security controls, encryption, and access management solutions."
+            },
+              {
+                "heading":"Security Audits and Assessments",
+                "imageUrl":"services/background.jpg",
+                "content":"Conduct comprehensive security audits, vulnerability assessments, and penetration testing to identify and remediate security gaps before they are exploited by malicious actors."
+            },
+             {
+                "heading":"Security Awareness Training",
+                "imageUrl":"services/background.jpg",
+                "content":"Educate your employees about cybersecurity best practices, phishing awareness, and safe online behavior to strengthen your organization's overall security posture."
+            }
+
+        ],
+        "footer":[
+           {
+                "heading":"Expertise",
+                "imageUrl":"services/customer-review.png",
+                "content":"Our team of cybersecurity professionals possesses deep expertise and industry certifications, ensuring we deliver effective solutions tailored to your specific security requirements."
+            },
+              {
+                "heading":"proactive Approach",
+                "imageUrl":"services/approach.png",
+                "content":"We adopt a proactive approach to cybersecurity, staying ahead of emerging threats and continuously improving our security measures to protect your organization."
+              },
+                {
+                "heading":"Compliance",
+                "imageUrl":"services/file.png",
+                "content":" Ensure compliance with industry regulations and standards such as GDPR, HIPAA, PCI DSS, and others, with our comprehensive cybersecurity solutions and services."
+            },
+              {
+                "heading":"24/7 Monitoring and Support",
+                "imageUrl":"services/24-hours-service.png",
+                "content":"Benefit from round-the-clock monitoring, threat detection, and incident response services to promptly address security incidents and minimize potential impact."
+            }
+        ]
+    }
+]
